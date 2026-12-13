@@ -2,8 +2,13 @@ import SwiftUI
 
 struct CalculatorView: View {
     @Bindable var store: RecipeStore
+    #if DEBUG
+    @State private var showingIngredients = ScreenshotMode.sheet == "ingredients"
+    @State private var showingInfo = ScreenshotMode.sheet == "info"
+    #else
     @State private var showingIngredients = false
     @State private var showingInfo = false
+    #endif
     @State private var confirmingReset = false
 
     private var recipe: Recipe { store.recipe }

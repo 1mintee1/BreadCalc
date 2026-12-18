@@ -65,7 +65,9 @@ No sign-up, no tracking, no internet connection needed. Works in light and dark 
 4. `2-ingredients.png` — choosing ingredients
 5. `5-info.png` — about the math
 
-App Store Connect scales these down for smaller iPhones. The app also runs on iPad; if App Store Connect asks for iPad screenshots, ask Claude to capture 13" iPad ones.
+App Store Connect's iPhone slot only accepted the 6.1"/6.3" size, so the copies actually uploaded are the 1206 × 2622 versions in `AppStore/screenshots-6.3/`.
+
+iPad 13" display (2064 × 2752): same order, from `AppStore/screenshots-ipad/` (captured in the iPad Pro 13-inch simulator with the debug `-demo`/`-sheet` launch arguments).
 
 ## App Review Information
 - Sign-in required: No
